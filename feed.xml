@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Podcasts AMZ</title>
+    <link>https://muse.ai/podcasts/feed/1346363515235786/ccac790d-294e-44c9-ba24-4c7626c03d28</link>
+    <language>pt-BR</language>
+    <description>AMZ Features: Pikachu e Alex apresentam os recursos dos sistemas da AMZ Data Software, um sistema por vez.</description>
+    <itunes:author>AMZ Data Software</itunes:author>
+    <itunes:summary>AMZ Features: Pikachu e Alex apresentam os recursos dos sistemas da AMZ Data Software, um sistema por vez.</itunes:summary>
+    <itunes:owner>
+      <itunes:name>AMZ Data Software</itunes:name>
+      <itunes:email>ceo@amzdatasoftware.com</itunes:email>
+    </itunes:owner>
+    <managingEditor>ceo@amzdatasoftware.com (AMZ Data Software)</managingEditor>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="Technology" />
+    <item>
+      <title>Mergulho no OmniSync ERP: o varejo inteiro num lugar só</title>
+      <description>Pikachu e Alex mergulham no OmniSync ERP: vendas, estoque e financeiro num só lugar, ponto de venda no balcão e a visão de todas as lojas juntas — e as novidades do Menu na Mesa no fim do episódio.</description>
+      <itunes:summary>Pikachu e Alex mergulham no OmniSync ERP: vendas, estoque e financeiro num só lugar, ponto de venda no balcão e a visão de todas as lojas juntas — e as novidades do Menu na Mesa no fim do episódio.</itunes:summary>
+      <enclosure url="https://muse.ai/podcasts/media/1346363515235786/ccac790d-294e-44c9-ba24-4c7626c03d28/ep-eb8d48f2-68d5-4ba9-a1d8-0ab14c11ebbf.mp3" length="6939390" type="audio/mpeg" />
+      <guid isPermaLink="false">mergulho-no-omnisync-erp-o-varejo-inteiro-num-lugar-so-2026-12-10</guid>
+      <pubDate>Wed, 10 Dec 2026 10:29:12 GMT</pubDate>
+      <itunes:duration>432</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>AMZ Features: os 7 sistemas da AMZ Data Software</title>
+      <description>Pikachu e Alex apresentam os sete sistemas da AMZ Data Software e os recursos que fazem diferença para cada negócio.</description>
+      <itunes:summary>Pikachu e Alex apresentam os sete sistemas da AMZ Data Software e os recursos que fazem diferença para cada negócio.</itunes:summary>
+      <enclosure url="https://muse.ai/podcasts/media/1346363515235786/ccac790d-294e-44c9-ba24-4c7626c03d28/ep-64a59cf2-982b-4710-b3c3-a2f88fbdc2e9.mp3" length="6372990" type="audio/mpeg" />
+      <guid isPermaLink="false">amz-features-os-7-sistemas-da-amz-data-software-2026-12-09</guid>
+      <pubDate>Tue, 09 Dec 2026 17:18:41 GMT</pubDate>
+      <itunes:duration>397</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>
