@@ -6,6 +6,12 @@
     <language>pt-BR</language>
     <description>AMZ Features: Pikachu e Alex apresentam os recursos dos sistemas da AMZ Data Software, um sistema por vez.</description>
     <itunes:author>AMZ Data Software</itunes:author>
+    <itunes:image href="https://amzdatasoftware.github.io/podcasts-amz/cover.jpg" />
+    <image>
+      <url>https://amzdatasoftware.github.io/podcasts-amz/cover.jpg</url>
+      <title>Podcasts AMZ</title>
+      <link>https://muse.ai/podcasts/feed/1346363515235786/ccac790d-294e-44c9-ba24-4c7626c03d28</link>
+    </image>
     <itunes:summary>AMZ Features: Pikachu e Alex apresentam os recursos dos sistemas da AMZ Data Software, um sistema por vez.</itunes:summary>
     <itunes:owner>
       <itunes:name>AMZ Data Software</itunes:name>
