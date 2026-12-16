@@ -22,6 +22,17 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Technology" />
     <item>
+      <title>Mergulho no TelemedCore: telemedicina segura, do agendamento à receita</title>
+      <description>Mateus, Finn e Fernando mergulham no TelemedCore: telemedicina para médicos, clínicas e hospitais com videoconsulta em alta definição, agenda inteligente, prontuário digital com receitas em PDF, controle de acesso por perfil com auditoria, equipes com permissões próprias e pagamentos integrados com divisão automática.</description>
+      <itunes:summary>Mateus, Finn e Fernando mergulham no TelemedCore: telemedicina para médicos, clínicas e hospitais com videoconsulta em alta definição, agenda inteligente, prontuário digital com receitas em PDF, controle de acesso por perfil com auditoria, equipes com permissões próprias e pagamentos integrados com divisão automática.</itunes:summary>
+      <enclosure url="https://muse.ai/podcasts/media/1346363515235786/ccac790d-294e-44c9-ba24-4c7626c03d28/ep-5c288d15-65f3-4fc1-b501-4d854b93f7bb.mp3" length="5996900" type="audio/mpeg" />
+      <guid isPermaLink="false">mergulho-no-telemedcore-telemedicina-segura-do-agendamento-a-receita-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 10:29:46 +0000</pubDate>
+      <itunes:duration>373</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Novidades do Growfin ERP: fechamento, automação e permissões</title>
       <description>Mateus, Finn e Fernando apresentam as novidades do Growfin ERP que entraram no ar: fechamento de período com trava no servidor, automações da conciliação sem duplicar lançamento, importação de planilha do Excel e usuários com permissões por empresa.</description>
       <itunes:summary>Mateus, Finn e Fernando apresentam as novidades do Growfin ERP que entraram no ar: fechamento de período com trava no servidor, automações da conciliação sem duplicar lançamento, importação de planilha do Excel e usuários com permissões por empresa.</itunes:summary>
