@@ -1,18 +1,18 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <title>Podcasts AMZ</title>
-    <link>https://muse.ai/podcasts/feed/1346363515235786/ccac790d-294e-44c9-ba24-4c7626c03d28</link>
+    <link>https://amzdatasoftware.github.io/podcasts-amz/sistemas.html</link>
     <language>pt-BR</language>
-    <description>AMZ Features: Mateus, Finn e Fernando apresentam os recursos dos sistemas da AMZ Data Software, um sistema por vez.</description>
+    <description>&lt;p&gt;AMZ Features: Mateus, Finn e Fernando apresentam os recursos dos sistemas da AMZ Data Software, um sistema por vez.&lt;/p&gt;&lt;p&gt;Cada episódio traz na descrição o link direto para conhecer e se cadastrar no sistema apresentado. &lt;a href="https://amzdatasoftware.github.io/podcasts-amz/sistemas.html"&gt;Veja todos os sistemas da AMZ&lt;/a&gt;&lt;/p&gt;</description>
     <itunes:author>AMZ Data Software</itunes:author>
     <itunes:image href="https://amzdatasoftware.github.io/podcasts-amz/cover.jpg" />
     <image>
       <url>https://amzdatasoftware.github.io/podcasts-amz/cover.jpg</url>
       <title>Podcasts AMZ</title>
-      <link>https://muse.ai/podcasts/feed/1346363515235786/ccac790d-294e-44c9-ba24-4c7626c03d28</link>
+      <link>https://amzdatasoftware.github.io/podcasts-amz/sistemas.html</link>
     </image>
-    <itunes:summary>AMZ Features: Mateus, Finn e Fernando apresentam os recursos dos sistemas da AMZ Data Software, um sistema por vez.</itunes:summary>
+    <itunes:summary>AMZ Features: Mateus, Finn e Fernando apresentam os recursos dos sistemas da AMZ Data Software, um sistema por vez. Cada episódio traz na descrição o link direto para conhecer e se cadastrar no sistema apresentado.</itunes:summary>
     <itunes:owner>
       <itunes:name>AMZ Data Software</itunes:name>
       <itunes:email>ceo@amzdatasoftware.com</itunes:email>
@@ -23,7 +23,8 @@
     <itunes:category text="Technology" />
     <item>
       <title>Mergulho no Patrimônios AMZ: a equipe de IA que cuida dos seus ativos</title>
-      <description>Mateus, Finn e Fernando mergulham no Patrimônios AMZ: gestão e depreciação de ativos com seis supervisores de IA publicando o Diário do Patrimônio, assistente que executa pelo chat e pelo WhatsApp, depreciação em dois livros, créditos de CIAP, inventário pelo celular e alertas de vencimento.</description>
+      <link>https://amzpatrimonial.com/landing</link>
+      <description>&lt;p&gt;Mateus, Finn e Fernando mergulham no Patrimônios AMZ: gestão e depreciação de ativos com seis supervisores de IA publicando o Diário do Patrimônio, assistente que executa pelo chat e pelo WhatsApp, depreciação em dois livros, créditos de CIAP, inventário pelo celular e alertas de vencimento.&lt;/p&gt;&lt;p&gt;&lt;a href="https://amzpatrimonial.com/landing"&gt;Conheça o Patrimônios AMZ e faça seu cadastro&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://amzdatasoftware.github.io/podcasts-amz/sistemas.html#patrimonios-amz"&gt;Ver todos os sistemas da AMZ&lt;/a&gt;&lt;/p&gt;</description>
       <itunes:summary>Mateus, Finn e Fernando mergulham no Patrimônios AMZ: gestão e depreciação de ativos com seis supervisores de IA publicando o Diário do Patrimônio, assistente que executa pelo chat e pelo WhatsApp, depreciação em dois livros, créditos de CIAP, inventário pelo celular e alertas de vencimento.</itunes:summary>
       <enclosure url="https://muse.ai/podcasts/media/1346363515235786/ccac790d-294e-44c9-ba24-4c7626c03d28/ep-e8439c49-4841-4647-8477-2b46b88cd609.mp3" length="7797092" type="audio/mpeg" />
       <guid isPermaLink="false">mergulho-no-patrimonios-amz-a-equipe-de-ia-que-cuida-dos-seus-ativos-2026-12-17</guid>
@@ -34,7 +35,8 @@
     </item>
     <item>
       <title>Mergulho no TelemedCore: telemedicina segura, do agendamento à receita</title>
-      <description>Mateus, Finn e Fernando mergulham no TelemedCore: telemedicina para médicos, clínicas e hospitais com videoconsulta em alta definição, agenda inteligente, prontuário digital com receitas em PDF, controle de acesso por perfil com auditoria, equipes com permissões próprias e pagamentos integrados com divisão automática.</description>
+      <link>https://telemedicina.base44.app/landing</link>
+      <description>&lt;p&gt;Mateus, Finn e Fernando mergulham no TelemedCore: telemedicina para médicos, clínicas e hospitais com videoconsulta em alta definição, agenda inteligente, prontuário digital com receitas em PDF, controle de acesso por perfil com auditoria, equipes com permissões próprias e pagamentos integrados com divisão automática.&lt;/p&gt;&lt;p&gt;&lt;a href="https://telemedicina.base44.app/landing"&gt;Conheça o TelemedCore e faça seu cadastro&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://amzdatasoftware.github.io/podcasts-amz/sistemas.html#telemedcore"&gt;Ver todos os sistemas da AMZ&lt;/a&gt;&lt;/p&gt;</description>
       <itunes:summary>Mateus, Finn e Fernando mergulham no TelemedCore: telemedicina para médicos, clínicas e hospitais com videoconsulta em alta definição, agenda inteligente, prontuário digital com receitas em PDF, controle de acesso por perfil com auditoria, equipes com permissões próprias e pagamentos integrados com divisão automática.</itunes:summary>
       <enclosure url="https://muse.ai/podcasts/media/1346363515235786/ccac790d-294e-44c9-ba24-4c7626c03d28/ep-5c288d15-65f3-4fc1-b501-4d854b93f7bb.mp3" length="5996900" type="audio/mpeg" />
       <guid isPermaLink="false">mergulho-no-telemedcore-telemedicina-segura-do-agendamento-a-receita-2026-12-16</guid>
@@ -45,7 +47,8 @@
     </item>
     <item>
       <title>Novidades do Growfin ERP: fechamento, automação e permissões</title>
-      <description>Mateus, Finn e Fernando apresentam as novidades do Growfin ERP que entraram no ar: fechamento de período com trava no servidor, automações da conciliação sem duplicar lançamento, importação de planilha do Excel e usuários com permissões por empresa.</description>
+      <link>https://amzdatasoftware.github.io/podcasts-amz/sistemas.html#growfin-erp</link>
+      <description>&lt;p&gt;Mateus, Finn e Fernando apresentam as novidades do Growfin ERP que entraram no ar: fechamento de período com trava no servidor, automações da conciliação sem duplicar lançamento, importação de planilha do Excel e usuários com permissões por empresa.&lt;/p&gt;&lt;p&gt;&lt;a href="https://amzdatasoftware.github.io/podcasts-amz/sistemas.html#growfin-erp"&gt;Veja o Growfin ERP enquanto escuta&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://growfin-erp-31f03b2b.base44.app"&gt;Entre ou cadastre-se no Growfin ERP com Google&lt;/a&gt;&lt;/p&gt;</description>
       <itunes:summary>Mateus, Finn e Fernando apresentam as novidades do Growfin ERP que entraram no ar: fechamento de período com trava no servidor, automações da conciliação sem duplicar lançamento, importação de planilha do Excel e usuários com permissões por empresa.</itunes:summary>
       <enclosure url="https://muse.ai/podcasts/media/1346363515235786/ccac790d-294e-44c9-ba24-4c7626c03d28/ep-8aa7970b-cff0-4d12-bdc4-0dfef9f72e3d.mp3" length="6854372" type="audio/mpeg" />
       <guid isPermaLink="false">novidades-do-growfin-erp-fechamento-automacao-e-permissoes-2026-12-15</guid>
@@ -56,7 +59,8 @@
     </item>
     <item>
       <title>Mergulho no Nexus Literário: dite uma história e veja o multiverso responder</title>
-      <description>Mateus, Finn e Fernando mergulham no Nexus Literário: o RPG narrativo com inteligência artificial da AMZ, para jogadores, mestres, leitores e escritores de fantasia, terror e ficção científica, com começo gratuito de dez mil tokens e os pacotes Gênesis, Multiverso e Omniversal.</description>
+      <link>https://nexus-literario-copy-b5228286.base44.app/landing</link>
+      <description>&lt;p&gt;Mateus, Finn e Fernando mergulham no Nexus Literário: o RPG narrativo com inteligência artificial da AMZ, para jogadores, mestres, leitores e escritores de fantasia, terror e ficção científica, com começo gratuito de dez mil tokens e os pacotes Gênesis, Multiverso e Omniversal.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nexus-literario-copy-b5228286.base44.app/landing"&gt;Conheça o Nexus Literário e comece a jogar&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://amzdatasoftware.github.io/podcasts-amz/sistemas.html#nexus-literario"&gt;Ver todos os sistemas da AMZ&lt;/a&gt;&lt;/p&gt;</description>
       <itunes:summary>Mateus, Finn e Fernando mergulham no Nexus Literário: o RPG narrativo com inteligência artificial da AMZ, para jogadores, mestres, leitores e escritores de fantasia, terror e ficção científica, com começo gratuito de dez mil tokens e os pacotes Gênesis, Multiverso e Omniversal.</itunes:summary>
       <enclosure url="https://muse.ai/podcasts/media/1346363515235786/ccac790d-294e-44c9-ba24-4c7626c03d28/ep-7af010ac-3e0b-480a-80db-3ce2ca333a67.mp3" length="5864190" type="audio/mpeg" />
       <guid isPermaLink="false">mergulho-no-nexus-literario-dite-uma-historia-e-veja-o-multiverso-responder-2026-12-14</guid>
@@ -67,7 +71,8 @@
     </item>
     <item>
       <title>Mergulho no Finflow: as finanças do casal sem discussão</title>
-      <description>Mateus, Finn e Fernando mergulham no Finflow: finanças de casal e família com Pix e WhatsApp, gastos organizados e extratos acompanhados, divisão das contas, o décimo terceiro salário e os planos com começo gratuito.</description>
+      <link>https://finflowv1.base44.app/landing</link>
+      <description>&lt;p&gt;Mateus, Finn e Fernando mergulham no Finflow: finanças de casal e família com Pix e WhatsApp, gastos organizados e extratos acompanhados, divisão das contas, o décimo terceiro salário e os planos com começo gratuito.&lt;/p&gt;&lt;p&gt;&lt;a href="https://finflowv1.base44.app/landing"&gt;Conheça o Finflow e faça seu cadastro&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://amzdatasoftware.github.io/podcasts-amz/sistemas.html#finflow"&gt;Ver todos os sistemas da AMZ&lt;/a&gt;&lt;/p&gt;</description>
       <itunes:summary>Mateus, Finn e Fernando mergulham no Finflow: finanças de casal e família com Pix e WhatsApp, gastos organizados e extratos acompanhados, divisão das contas, o décimo terceiro salário e os planos com começo gratuito.</itunes:summary>
       <enclosure url="https://muse.ai/podcasts/media/1346363515235786/ccac790d-294e-44c9-ba24-4c7626c03d28/ep-7d957a42-48b7-4f20-b7ba-641d14080658.mp3" length="5664894" type="audio/mpeg" />
       <guid isPermaLink="false">mergulho-no-finflow-as-financas-do-casal-sem-discussao-2026-12-13</guid>
@@ -78,7 +83,8 @@
     </item>
     <item>
       <title>Mergulho no Menu na Mesa: do QR na mesa à margem de cada prato</title>
-      <description>Mateus, Finn e Fernando mergulham no Menu na Mesa: cardápio por QR sem aplicativo, pedidos e conta por cliente, painel da cozinha, delivery, estoque com ficha técnica, compras com margem por prato, planos e o indique e ganhe.</description>
+      <link>https://sophisticated-dine-flow-pro.base44.app</link>
+      <description>&lt;p&gt;Mateus, Finn e Fernando mergulham no Menu na Mesa: cardápio por QR sem aplicativo, pedidos e conta por cliente, painel da cozinha, delivery, estoque com ficha técnica, compras com margem por prato, planos e o indique e ganhe.&lt;/p&gt;&lt;p&gt;&lt;a href="https://sophisticated-dine-flow-pro.base44.app"&gt;Conheça o Menu na Mesa e crie seu restaurante&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://amzdatasoftware.github.io/podcasts-amz/sistemas.html#menu-na-mesa"&gt;Ver todos os sistemas da AMZ&lt;/a&gt;&lt;/p&gt;</description>
       <itunes:summary>Mateus, Finn e Fernando mergulham no Menu na Mesa: cardápio por QR sem aplicativo, pedidos e conta por cliente, painel da cozinha, delivery, estoque com ficha técnica, compras com margem por prato, planos e o indique e ganhe.</itunes:summary>
       <enclosure url="https://muse.ai/podcasts/media/1346363515235786/ccac790d-294e-44c9-ba24-4c7626c03d28/ep-458c1dea-2332-4f3a-b084-c1a824676d7e.mp3" length="5663742" type="audio/mpeg" />
       <guid isPermaLink="false">mergulho-no-menu-na-mesa-do-qr-na-mesa-a-margem-de-cada-prato-2026-12-12</guid>
@@ -89,7 +95,8 @@
     </item>
     <item>
       <title>Mergulho no Growfin ERP: do Conta Azul ao ERP financeiro completo</title>
-      <description>Mateus, Finn e Fernando mergulham no Growfin ERP: importador do backup do Conta Azul, conciliação com aprendizado, IA no WhatsApp e o caminho para virar um ERP financeiro completo.</description>
+      <link>https://amzdatasoftware.github.io/podcasts-amz/sistemas.html#growfin-erp</link>
+      <description>&lt;p&gt;Mateus, Finn e Fernando mergulham no Growfin ERP: importador do backup do Conta Azul, conciliação com aprendizado, IA no WhatsApp e o caminho para virar um ERP financeiro completo.&lt;/p&gt;&lt;p&gt;&lt;a href="https://amzdatasoftware.github.io/podcasts-amz/sistemas.html#growfin-erp"&gt;Veja o Growfin ERP enquanto escuta&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://growfin-erp-31f03b2b.base44.app"&gt;Entre ou cadastre-se no Growfin ERP com Google&lt;/a&gt;&lt;/p&gt;</description>
       <itunes:summary>Mateus, Finn e Fernando mergulham no Growfin ERP: importador do backup do Conta Azul, conciliação com aprendizado, IA no WhatsApp e o caminho para virar um ERP financeiro completo.</itunes:summary>
       <enclosure url="https://muse.ai/podcasts/media/1346363515235786/ccac790d-294e-44c9-ba24-4c7626c03d28/ep-9011c899-9218-4848-9054-02827927dcde.mp3" length="6526590" type="audio/mpeg" />
       <guid isPermaLink="false">mergulho-no-growfin-erp-do-conta-azul-ao-erp-financeiro-completo-2026-12-11</guid>
@@ -100,7 +107,8 @@
     </item>
     <item>
       <title>Mergulho no OmniSync ERP: o varejo inteiro num lugar só</title>
-      <description>Pikachu e Alex mergulham no OmniSync ERP: vendas, estoque e financeiro num só lugar, ponto de venda no balcão e a visão de todas as lojas juntas — e as novidades do Menu na Mesa no fim do episódio.</description>
+      <link>https://amzerpeasy.com/landing</link>
+      <description>&lt;p&gt;Pikachu e Alex mergulham no OmniSync ERP: vendas, estoque e financeiro num só lugar, ponto de venda no balcão e a visão de todas as lojas juntas — e as novidades do Menu na Mesa no fim do episódio.&lt;/p&gt;&lt;p&gt;&lt;a href="https://amzerpeasy.com/landing"&gt;Conheça o OmniSync ERP e faça seu cadastro&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://sophisticated-dine-flow-pro.base44.app"&gt;Também citado neste episódio: Menu na Mesa&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://amzdatasoftware.github.io/podcasts-amz/sistemas.html#omnisync"&gt;Ver todos os sistemas da AMZ&lt;/a&gt;&lt;/p&gt;</description>
       <itunes:summary>Pikachu e Alex mergulham no OmniSync ERP: vendas, estoque e financeiro num só lugar, ponto de venda no balcão e a visão de todas as lojas juntas — e as novidades do Menu na Mesa no fim do episódio.</itunes:summary>
       <enclosure url="https://muse.ai/podcasts/media/1346363515235786/ccac790d-294e-44c9-ba24-4c7626c03d28/ep-eb8d48f2-68d5-4ba9-a1d8-0ab14c11ebbf.mp3" length="6939390" type="audio/mpeg" />
       <guid isPermaLink="false">mergulho-no-omnisync-erp-o-varejo-inteiro-num-lugar-so-2026-12-10</guid>
@@ -111,7 +119,8 @@
     </item>
     <item>
       <title>AMZ Features: os 7 sistemas da AMZ Data Software</title>
-      <description>Pikachu e Alex apresentam os sete sistemas da AMZ Data Software e os recursos que fazem diferença para cada negócio.</description>
+      <link>https://amzdatasoftware.github.io/podcasts-amz/sistemas.html</link>
+      <description>&lt;p&gt;Pikachu e Alex apresentam os sete sistemas da AMZ Data Software e os recursos que fazem diferença para cada negócio.&lt;/p&gt;&lt;p&gt;Veja cada sistema enquanto escuta e faça seu cadastro:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://amzerpeasy.com/landing"&gt;OmniSync ERP&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://sophisticated-dine-flow-pro.base44.app"&gt;Menu na Mesa&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://finflowv1.base44.app/landing"&gt;Finflow&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://nexus-literario-copy-b5228286.base44.app/landing"&gt;Nexus Literário&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://telemedicina.base44.app/landing"&gt;TelemedCore&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://amzpatrimonial.com/landing"&gt;Patrimônios AMZ&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://amz-facilities.base44.app"&gt;AMZ Facilities&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://amzdatasoftware.github.io/podcasts-amz/sistemas.html"&gt;Ver todos os sistemas da AMZ&lt;/a&gt;&lt;/p&gt;</description>
       <itunes:summary>Pikachu e Alex apresentam os sete sistemas da AMZ Data Software e os recursos que fazem diferença para cada negócio.</itunes:summary>
       <enclosure url="https://muse.ai/podcasts/media/1346363515235786/ccac790d-294e-44c9-ba24-4c7626c03d28/ep-64a59cf2-982b-4710-b3c3-a2f88fbdc2e9.mp3" length="6372990" type="audio/mpeg" />
       <guid isPermaLink="false">amz-features-os-7-sistemas-da-amz-data-software-2026-12-09</guid>
