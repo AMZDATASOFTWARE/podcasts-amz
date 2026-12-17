@@ -22,6 +22,17 @@
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Technology" />
     <item>
+      <title>Mergulho no Patrimônios AMZ: a equipe de IA que cuida dos seus ativos</title>
+      <description>Mateus, Finn e Fernando mergulham no Patrimônios AMZ: gestão e depreciação de ativos com seis supervisores de IA publicando o Diário do Patrimônio, assistente que executa pelo chat e pelo WhatsApp, depreciação em dois livros, créditos de CIAP, inventário pelo celular e alertas de vencimento.</description>
+      <itunes:summary>Mateus, Finn e Fernando mergulham no Patrimônios AMZ: gestão e depreciação de ativos com seis supervisores de IA publicando o Diário do Patrimônio, assistente que executa pelo chat e pelo WhatsApp, depreciação em dois livros, créditos de CIAP, inventário pelo celular e alertas de vencimento.</itunes:summary>
+      <enclosure url="https://muse.ai/podcasts/media/1346363515235786/ccac790d-294e-44c9-ba24-4c7626c03d28/ep-e8439c49-4841-4647-8477-2b46b88cd609.mp3" length="7797092" type="audio/mpeg" />
+      <guid isPermaLink="false">mergulho-no-patrimonios-amz-a-equipe-de-ia-que-cuida-dos-seus-ativos-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 10:29:54 +0000</pubDate>
+      <itunes:duration>486</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Mergulho no TelemedCore: telemedicina segura, do agendamento à receita</title>
       <description>Mateus, Finn e Fernando mergulham no TelemedCore: telemedicina para médicos, clínicas e hospitais com videoconsulta em alta definição, agenda inteligente, prontuário digital com receitas em PDF, controle de acesso por perfil com auditoria, equipes com permissões próprias e pagamentos integrados com divisão automática.</description>
       <itunes:summary>Mateus, Finn e Fernando mergulham no TelemedCore: telemedicina para médicos, clínicas e hospitais com videoconsulta em alta definição, agenda inteligente, prontuário digital com receitas em PDF, controle de acesso por perfil com auditoria, equipes com permissões próprias e pagamentos integrados com divisão automática.</itunes:summary>
